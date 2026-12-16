@@ -1,13 +1,10 @@
-# 📊 BI_VENTES_SA |  Sales Analytics Dashboard  
+# 📊 BI |  Sales Analytics Dashboard 
 
 ### 🚀 End-to-End Business Intelligence Project :
 
-**SQL Server • Power Query • Data Modeling • DAX • Power BI • GitHub **
+**SQL Server ==> Power Query  ==> Data Modeling ==> DAX  ==> Power BI  ==>GitHub **
 
----
-
-## 🌟 Présentation du projet 
-
+## 🌟 Présentation du projet
 
 **BI_VENTES_SA** est un projet complet de Business Intelligence consacré à l'analyse des performances commerciales d'une entreprise
 
@@ -16,7 +13,6 @@ Il repose sur une base de données relationnelle **SQL Server** et un tableau de
 L'objectif est de transformer les données transactionnelles en indicateurs décisionnels pour faciliter le suivi de l'activité commerciale, l'identification des tendances et l'analyse des performances.
 
 Le dashboard couvre sept domaines d'analyse : ventes, clients, produits, employés, expéditions, transporteurs et géographie.
-
 
 ### 🎯 Objectifs métier
 
@@ -33,7 +29,7 @@ Le dashboard couvre sept domaines d'analyse : ventes, clients, produits, employ�
 
 ## 📸 Aperçu du dashboard
 
-### Vue Exécutive
+### Vue Exécutive 
 
 ![Vue Exécutive](Dashboard_POWER_BI_VENTES/01_vue_executive.png)
 
