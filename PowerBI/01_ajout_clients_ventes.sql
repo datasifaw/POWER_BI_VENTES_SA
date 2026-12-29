@@ -24,7 +24,7 @@ BEGIN TRY
     CREATE TABLE #DemoClients (
         ClientId VARCHAR(5) NOT NULL PRIMARY KEY,
         NomSociete NVARCHAR(80) NOT NULL,
-        Adresse NVARCHAR(120) NOT NULL,
+        Adresse NVARCHAR(100) NOT NULL,
         Ville NVARCHAR(50) NOT NULL,
         Region NVARCHAR(50) NOT NULL,
         Pays NVARCHAR(30) NOT NULL,

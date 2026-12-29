@@ -17,7 +17,7 @@ BEGIN TRY
     (
         ClientId VARCHAR(5) PRIMARY KEY,
         NomSociete NVARCHAR(80),
-        Adresse NVARCHAR(120),
+        Adresse NVARCHAR(100),
         Ville NVARCHAR(50),
         Region NVARCHAR(50),
         CodePostal NVARCHAR(12),
