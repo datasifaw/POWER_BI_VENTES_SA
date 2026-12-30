@@ -115,7 +115,7 @@
                     "Entity": "_Mesures"
                   }
                 },
-                "Property": "Qte Vendue"
+                "Property": "Commandes Moyennes par Employé"
               }
             },
             "direction": "Descending"
